@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Números Primos - Prueba Practica</title>
+</head>
+<body>
+<div>
+    <h1>Buscar Números Primos</h1>
+
+    <form action="primos" method="post">
+        <div>
+            <label for="inicio">Número de Inicio: </label>
+            <input type="number" id="inicio" name="inicio" min="1" value="1" required>
+        </div>
+        <br>
+        <div>
+            <label for="fin">Número Final: </label>
+            <input type="number" id="fin" name="fin" min="2" value="100" required>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <div>
+            <label>Formato de resultado: </label>
+            <div>
+                <input type="radio" id="web" name="formato" value="web" checked>
+                <label for="web">Mostrar en página web</label>
+            </div>
+            <div>
+                <input type="radio" id="pdf" name="formato" value="pdf">
+                <label for="pdf">Descargar PDF directamente</label>
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <button type="submit">Buscar Números Primos</button>
+    </form>
+</div>
+</body>
+</html>
